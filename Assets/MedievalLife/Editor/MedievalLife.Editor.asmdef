@@ -1,0 +1,19 @@
+{
+  "name": "MedievalLife.Editor",
+  "rootNamespace": "MedievalLife.Editor",
+  "references": [
+    "MedievalLife.Core",
+    "MedievalLife.Unity"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

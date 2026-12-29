@@ -1,0 +1,16 @@
+{
+  "name": "MedievalLife.Unity",
+  "rootNamespace": "MedievalLife.Unity",
+  "references": [
+    "MedievalLife.Core"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

@@ -1,0 +1,76 @@
+# Unity Build Automation & Local Unity ignores
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+
+# Visual Studio / Rider / IDE cache
+.vs/
+.vscode/
+.idea/
+ExportedObj/
+.consulo/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+sysinfo.txt
+
+# Unity build artifacts
+*.apk
+*.aab
+*.unitypackage
+*.app
+crashlytics-build.properties
+InitTestScene*.unity*
+
+# Android / Gradle / Caches
+.gradle/
+local.properties
+
+# Standalone .NET test build output
+Tests/**/bin/
+Tests/**/obj/
+*.exe
+*.dll.tmp
+
+# Persistent local save files
+medieval_life_*.json
+*.bak
+
+# SECURITY: NEVER commit credentials, keystores, tokens, or secrets
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.pem
+*.key
+.env
+.env.*
+*secret*
+*token*
+*credential*
+*password*
+
+# OS generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
